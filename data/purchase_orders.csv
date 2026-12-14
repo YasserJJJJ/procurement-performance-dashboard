@@ -1,0 +1,121 @@
+po_id,supplier,category,order_date,expected_date,delivery_date,budget_cad,order_value_cad
+PO-0001,Summit Transport,Transport,2026-01-29,2026-02-05,2026-02-08,2030,1887
+PO-0002,Summit Transport,Transport,2026-05-20,2026-05-29,2026-06-13,1760,1696
+PO-0003,Harbour Office,Office supplies,2026-06-04,2026-06-11,2026-06-18,450,476
+PO-0004,Cedar Safety,Safety supplies,2026-04-25,2026-05-20,2026-05-20,390,442
+PO-0005,Summit Transport,Transport,2026-04-19,2026-05-06,2026-05-09,4090,4080
+PO-0006,Atlas Industrial,Equipment,2026-04-08,2026-04-18,2026-04-18,2520,2858
+PO-0007,Summit Transport,Transport,2026-04-28,2026-05-22,2026-05-23,2630,2788
+PO-0008,Summit Transport,Transport,2026-06-08,2026-06-26,2026-07-11,1860,2031
+PO-0009,Northline Logistics,Transport,2026-01-21,2026-02-04,2026-02-02,3230,3688
+PO-0010,Cedar Safety,Safety supplies,2026-04-05,2026-04-23,2026-04-23,800,879
+PO-0011,Atlas Industrial,Equipment,2026-06-05,2026-06-17,2026-06-24,1640,1656
+PO-0012,Summit Transport,Transport,2026-06-26,2026-07-20,,3410,3902
+PO-0013,Atlas Industrial,Equipment,2026-02-28,2026-03-08,2026-03-08,1450,1689
+PO-0014,Harbour Office,Office supplies,2026-03-22,2026-04-04,2026-04-07,540,558
+PO-0015,Northline Logistics,Transport,2026-02-05,2026-02-19,2026-02-26,4070,4169
+PO-0016,Harbour Office,Office supplies,2026-04-13,2026-05-01,2026-05-01,280,292
+PO-0017,Atlas Industrial,Equipment,2026-01-29,2026-02-09,2026-02-08,2160,1984
+PO-0018,Maple Components,Equipment,2026-06-02,2026-06-23,2026-06-30,1650,1936
+PO-0019,Summit Transport,Transport,2026-01-30,2026-02-23,2026-02-26,2540,2502
+PO-0020,Cedar Safety,Safety supplies,2026-04-27,2026-05-04,2026-05-04,840,880
+PO-0021,Atlas Industrial,Equipment,2026-06-10,2026-06-26,2026-07-03,1620,1816
+PO-0022,Harbour Office,Office supplies,2026-05-16,2026-05-23,2026-06-04,230,269
+PO-0023,Northline Logistics,Transport,2026-03-03,2026-03-11,2026-03-11,4650,4301
+PO-0024,Maple Components,Equipment,2026-01-18,2026-02-11,2026-02-10,1540,1632
+PO-0025,Northline Logistics,Transport,2026-05-16,2026-06-05,2026-06-05,4100,4510
+PO-0026,Summit Transport,Transport,2026-03-21,2026-04-09,2026-04-12,2980,2787
+PO-0027,Cedar Safety,Safety supplies,2026-01-17,2026-02-03,2026-01-31,520,501
+PO-0028,Atlas Industrial,Equipment,2026-06-11,2026-06-19,,1380,1374
+PO-0029,Harbour Office,Office supplies,2026-03-02,2026-03-17,2026-03-20,270,316
+PO-0030,Harbour Office,Office supplies,2026-05-28,2026-06-19,2026-06-19,500,478
+PO-0031,Atlas Industrial,Equipment,2026-06-18,2026-07-08,2026-07-08,2240,2490
+PO-0032,Summit Transport,Transport,2026-06-17,2026-06-27,2026-06-27,2540,2921
+PO-0033,Cedar Safety,Safety supplies,2026-02-19,2026-03-04,2026-03-11,640,628
+PO-0034,Cedar Safety,Safety supplies,2026-01-20,2026-02-10,2026-02-17,770,814
+PO-0035,Atlas Industrial,Equipment,2026-01-24,2026-02-07,2026-02-06,2270,2612
+PO-0036,Atlas Industrial,Equipment,2026-02-12,2026-03-03,2026-02-28,1850,2086
+PO-0037,Maple Components,Equipment,2026-03-15,2026-04-04,2026-04-11,1560,1490
+PO-0038,Cedar Safety,Safety supplies,2026-01-15,2026-02-09,,570,521
+PO-0039,Maple Components,Equipment,2026-05-09,2026-06-01,,1590,1824
+PO-0040,Atlas Industrial,Equipment,2026-06-02,2026-06-11,2026-06-11,3180,3387
+PO-0041,Harbour Office,Office supplies,2026-06-02,2026-06-10,2026-06-22,450,479
+PO-0042,Northline Logistics,Transport,2026-03-08,2026-03-21,2026-03-21,3060,3350
+PO-0043,Northline Logistics,Transport,2026-04-28,2026-05-15,,3710,3945
+PO-0044,Atlas Industrial,Equipment,2026-01-19,2026-02-12,2026-02-12,1580,1582
+PO-0045,Atlas Industrial,Equipment,2026-03-04,2026-03-22,2026-03-22,2970,3279
+PO-0046,Harbour Office,Office supplies,2026-06-17,2026-07-10,2026-07-07,420,491
+PO-0047,Atlas Industrial,Equipment,2026-02-04,2026-02-19,2026-02-17,2790,2637
+PO-0048,Northline Logistics,Transport,2026-06-04,2026-06-17,2026-06-17,3750,3662
+PO-0049,Maple Components,Equipment,2026-03-06,2026-03-14,2026-03-12,2020,1844
+PO-0050,Northline Logistics,Transport,2026-02-03,2026-02-18,2026-02-17,3510,3594
+PO-0051,Atlas Industrial,Equipment,2026-01-29,2026-02-07,2026-02-06,2970,3175
+PO-0052,Cedar Safety,Safety supplies,2026-04-21,2026-05-02,2026-04-29,920,1040
+PO-0053,Atlas Industrial,Equipment,2026-04-02,2026-04-15,2026-04-15,2020,2146
+PO-0054,Maple Components,Equipment,2026-06-08,2026-06-19,2026-06-19,2220,2520
+PO-0055,Maple Components,Equipment,2026-01-07,2026-01-19,2026-01-19,1460,1598
+PO-0056,Summit Transport,Transport,2026-03-05,2026-03-20,2026-03-22,1950,2248
+PO-0057,Maple Components,Equipment,2026-02-26,2026-03-11,2026-03-14,2010,2317
+PO-0058,Cedar Safety,Safety supplies,2026-01-07,2026-01-20,2026-01-21,900,1062
+PO-0059,Northline Logistics,Transport,2026-03-31,2026-04-23,2026-04-24,4350,4333
+PO-0060,Atlas Industrial,Equipment,2026-01-30,2026-02-14,2026-02-13,3270,2979
+PO-0061,Harbour Office,Office supplies,2026-04-22,2026-05-10,2026-05-10,560,523
+PO-0062,Harbour Office,Office supplies,2026-02-18,2026-03-05,2026-03-02,230,269
+PO-0063,Harbour Office,Office supplies,2026-06-25,2026-07-08,2026-07-08,550,642
+PO-0064,Harbour Office,Office supplies,2026-03-22,2026-04-01,2026-04-01,460,458
+PO-0065,Summit Transport,Transport,2026-03-17,2026-04-10,2026-04-12,3360,3393
+PO-0066,Summit Transport,Transport,2026-02-14,2026-03-11,2026-03-14,3780,3735
+PO-0067,Cedar Safety,Safety supplies,2026-04-21,2026-05-16,2026-05-28,660,679
+PO-0068,Cedar Safety,Safety supplies,2026-05-11,2026-06-02,2026-06-01,560,612
+PO-0069,Harbour Office,Office supplies,2026-03-27,2026-04-05,2026-04-05,300,287
+PO-0070,Atlas Industrial,Equipment,2026-01-12,2026-01-26,2026-01-29,2840,2931
+PO-0071,Summit Transport,Transport,2026-05-28,2026-06-10,2026-06-14,2290,2497
+PO-0072,Atlas Industrial,Equipment,2026-01-28,2026-02-17,2026-02-17,3220,3382
+PO-0073,Atlas Industrial,Equipment,2026-05-23,2026-06-06,2026-06-04,2910,3182
+PO-0074,Harbour Office,Office supplies,2026-06-02,2026-06-19,2026-06-22,470,492
+PO-0075,Harbour Office,Office supplies,2026-04-25,2026-05-07,2026-05-10,490,560
+PO-0076,Northline Logistics,Transport,2026-05-14,2026-06-05,2026-06-05,2140,2103
+PO-0077,Northline Logistics,Transport,2026-03-27,2026-04-13,2026-04-20,2350,2376
+PO-0078,Cedar Safety,Safety supplies,2026-06-30,2026-07-13,2026-07-11,580,600
+PO-0079,Atlas Industrial,Equipment,2026-02-22,2026-03-14,2026-03-15,2480,2732
+PO-0080,Harbour Office,Office supplies,2026-04-08,2026-04-30,2026-04-27,330,334
+PO-0081,Maple Components,Equipment,2026-05-18,2026-06-11,2026-06-23,1560,1527
+PO-0082,Maple Components,Equipment,2026-01-08,2026-01-27,2026-01-27,1980,2198
+PO-0083,Maple Components,Equipment,2026-02-02,2026-02-26,2026-02-23,1700,1857
+PO-0084,Atlas Industrial,Equipment,2026-06-14,2026-07-04,2026-07-03,1680,1639
+PO-0085,Northline Logistics,Transport,2026-02-24,2026-03-17,2026-03-17,4450,4364
+PO-0086,Maple Components,Equipment,2026-03-06,2026-03-15,,1630,1940
+PO-0087,Northline Logistics,Transport,2026-02-27,2026-03-08,2026-03-05,4650,4454
+PO-0088,Atlas Industrial,Equipment,2026-06-09,2026-06-20,2026-06-20,2650,2818
+PO-0089,Cedar Safety,Safety supplies,2026-04-30,2026-05-15,2026-05-15,750,838
+PO-0090,Atlas Industrial,Equipment,2026-02-11,2026-02-27,2026-02-25,3160,3372
+PO-0091,Maple Components,Equipment,2026-04-12,2026-04-25,2026-04-23,2020,1960
+PO-0092,Summit Transport,Transport,2026-03-19,2026-03-29,2026-04-13,2550,2612
+PO-0093,Northline Logistics,Transport,2026-01-18,2026-02-10,,3130,3262
+PO-0094,Maple Components,Equipment,2026-04-03,2026-04-24,2026-04-23,1890,2230
+PO-0095,Northline Logistics,Transport,2026-06-07,2026-07-01,2026-07-04,4300,4609
+PO-0096,Northline Logistics,Transport,2026-03-04,2026-03-13,2026-03-13,2620,2711
+PO-0097,Harbour Office,Office supplies,2026-06-21,2026-07-10,,520,495
+PO-0098,Cedar Safety,Safety supplies,2026-04-01,2026-04-16,2026-04-16,740,855
+PO-0099,Harbour Office,Office supplies,2026-01-03,2026-01-26,2026-01-26,470,490
+PO-0100,Cedar Safety,Safety supplies,2026-06-26,2026-07-18,,650,588
+PO-0101,Northline Logistics,Transport,2026-02-26,2026-03-17,2026-03-17,3590,3724
+PO-0102,Harbour Office,Office supplies,2026-03-30,2026-04-19,2026-04-26,470,460
+PO-0103,Northline Logistics,Transport,2026-03-01,2026-03-11,2026-03-11,4060,4774
+PO-0104,Summit Transport,Transport,2026-02-17,2026-03-02,2026-03-05,2380,2549
+PO-0105,Harbour Office,Office supplies,2026-06-02,2026-06-18,2026-06-16,330,332
+PO-0106,Northline Logistics,Transport,2026-01-04,2026-01-28,2026-01-27,4730,5016
+PO-0107,Summit Transport,Transport,2026-02-02,2026-02-24,2026-02-25,3130,3243
+PO-0108,Maple Components,Equipment,2026-03-29,2026-04-10,2026-04-07,2060,1922
+PO-0109,Atlas Industrial,Equipment,2026-04-13,2026-05-05,2026-05-03,2680,2530
+PO-0110,Harbour Office,Office supplies,2026-03-19,2026-03-28,2026-03-28,490,527
+PO-0111,Harbour Office,Office supplies,2026-02-27,2026-03-22,2026-03-23,380,437
+PO-0112,Maple Components,Equipment,2026-03-20,2026-04-14,,2200,2043
+PO-0113,Cedar Safety,Safety supplies,2026-06-10,2026-06-23,2026-06-23,480,456
+PO-0114,Atlas Industrial,Equipment,2026-02-10,2026-02-17,2026-02-18,2500,2461
+PO-0115,Cedar Safety,Safety supplies,2026-03-15,2026-03-31,2026-04-03,530,518
+PO-0116,Summit Transport,Transport,2026-05-31,2026-06-13,2026-06-17,2250,2122
+PO-0117,Northline Logistics,Transport,2026-02-06,2026-02-15,2026-02-12,2810,3139
+PO-0118,Harbour Office,Office supplies,2026-03-15,2026-04-05,2026-04-03,330,336
+PO-0119,Northline Logistics,Transport,2026-05-09,2026-06-02,2026-06-05,3640,4215
+PO-0120,Summit Transport,Transport,2026-03-24,2026-04-08,2026-04-08,4100,4684
